@@ -1,1 +1,2 @@
-Welcome to the Prototyping wiki!
+SRPG(仮)のwikiです。
+仕様書の役割を果たす他、ストーリーやキャラクターに関する設定などもここに書くことにします。
